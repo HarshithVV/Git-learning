@@ -15,3 +15,4 @@ const account = 230;
 // if you want to go back just make the head move to previous branch 
 // git log --oneline => shows the head and other nodes
 // git reset --hard id - will take head to previous commit 
+// to delete any specific commit - git revert id 
