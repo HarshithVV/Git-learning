@@ -19,3 +19,4 @@ const account = 230;
 
 // How to create branch - git checkout -b "feature"
 console.log("This applies on new branch called feature");
+console.log("Lets check");
